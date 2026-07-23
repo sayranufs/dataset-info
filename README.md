@@ -31,6 +31,9 @@ Random Forest: Accuracy 100%, Precision 100%, Recall 100%, F1 100%.
 ## Principais Resultados
 O Random Forest apresentou o melhor desempenho. Menor tempo de sono e maior tempo de tela estão associados a maiores níveis de estresse, ansiedade e burnout.
 
+## Uso de IA
+O uso da inteligencia artificial no projeto foi somente usado em sitacoes na criacao de textos apresentativos e revisao e correcao de codigo utilizado!
+
 ## Divisão das Contribuições
 ### Ryan Santos Macedo
 - Análise exploratória
